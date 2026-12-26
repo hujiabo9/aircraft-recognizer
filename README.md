@@ -6,9 +6,9 @@
 
 | 成员 | 方向 | 主要工具 | 职责 |
 | --- | --- | --- | --- |
-| 彭正瑜 | 数据 | Git / GitHub / Java | Wikimedia Commons 公开 API、小规模图片爬虫、整理图片与来源清单 |
+| 彭正煜 | 数据 | Git / GitHub / Java | Wikimedia Commons 公开 API、小规模图片爬虫、整理图片与来源清单 |
 | 张之洋 | 评估 | Git / GitHub / Java | 判断识别是否正确、统计与评估表、分析易混淆型号 |
-| 鲍季诺 | 训练 | Git / GitHub / Python | Kaggle 跑通参考模型推理、小规模训练、记录训练过程 |
+| 包季诺 | 训练 | Git / GitHub / Python | Kaggle 跑通参考模型推理、小规模训练、记录训练过程 |
 
 前 8 周三人一起打基础，第 9 周后分头推进各自的小任务。
 
@@ -49,9 +49,9 @@
 aircraft-recognizer/
 ├── README.md          # 项目说明、三人姓名、目标
 ├── docs/              # 笔记、每 2 周同步会记录
-├── scraper/           # 彭正瑜 · 图片爬虫
+├── scraper/           # 彭正煜 · 图片爬虫
 ├── evaluate/          # 张之洋 · 评估脚本与评估表
-└── training/          # 鲍季诺 · 训练脚本
+└── training/          # 包季诺 · 训练脚本
 ```
 
 ## 阶段安排
@@ -100,7 +100,7 @@ aircraft-recognizer/
 - 后端：Spring Boot + Java
 - 前端：Vue 3 + Element Plus
 - 数据库：SQLite
-- 识别：先用参考模型或鲍季诺训练出的 ONNX 模型
+- 识别：先用参考模型或包季诺训练出的 ONNX 模型
 - 功能：上传图片 → 显示型号和置信度 → 显示历史记录
 
 具体等第一阶段结果出来后再定。
