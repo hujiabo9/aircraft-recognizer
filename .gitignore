@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Java
+target/
+*.class
+.idea/
+*.iml
+.vscode/
+*.jar
+
+# Jupyter / Kaggle
+.ipynb_checkpoints/
+.kaggle/
+
+# 数据与模型
+data/
+datasets/
+*.pth
+*.pt
+*.onnx
+*.ckpt
+*.bin
+
+# 其他
+.DS_Store
+Thumbs.db
+*.log
